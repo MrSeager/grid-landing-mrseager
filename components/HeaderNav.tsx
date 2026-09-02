@@ -8,7 +8,7 @@ export default function HeaderNav() {
     const [open, setOpen] = useState<boolean>(false);
 
     return(
-        <header className="border-b border-[#4785ff] z-10 w-full flex px-10 py-5 justify-between">
+        <header className="border-b border-[#4785ff] z-10 w-full flex px-5 md:px-10 py-5 justify-between">
             <div className="flex gap-1 items-center justify-center">
                 <h1 className="text-[30px]">&#9679;</h1>
                 <h1 className="text-xl mt-0.5">Bridge Collective</h1>
@@ -36,10 +36,11 @@ export default function HeaderNav() {
                 }
             </button>
             <div 
+                onClick={() => setOpen(!open)}
                 className={`ease-in-out overflow-hidden bg-black/50 absolute top-21.5 bottom-0 right-0 z-100
                            duration-300 ${open ? 'w-full' : 'w-0'}`}
             >
-                <div className="overflow-hidden ms-auto max-w-[100%] md:max-w-[50%] lg:max-w-[25%] w-full flex flex-col items-end gap-0 px-10 py-15 h-full bg-[#2a54fe]">
+                <div onClick={(e) => e.stopPropagation()} className="overflow-hidden ms-auto max-w-[100%] md:max-w-[50%] lg:max-w-[25%] w-full flex flex-col items-end gap-0 px-10 py-15 h-full bg-[#335cff]">
                     <NavLink 
                         href="/"
                         name="About"

@@ -5,7 +5,7 @@ export default function MainComponent() {
     return(
         <main className="z-0 border border-[#4785ff] max-w-[120rem] w-full grid md:grid-cols-2 lg:grid-cols-4">
             <div 
-                className="aspect-1/1 cursor-pointer border border-[#4785ff] md:col-span-2 md:row-span-2 flex flex-col gap-10 items-start justify-center p-10 duration-300
+                className="aspect-1/1 cursor-pointer border border-[#4785ff] md:col-span-2 md:row-span-2 flex flex-col gap-10 items-start justify-center p-5 md:p-10 duration-300
                             hover:bg-[#335cff] hover:p-15 hover:gap-15">
                 <h2 className="text-[55px] text-base/12">A classroom <br className="hidden lg:block" /> for every child.</h2>
                 <p className="text-[#e5ecff] text-sm">We fund the schools, train the teachers, and<br className="hidden lg:block" /> measure what works — so every child we reach<br className="hidden lg:block" /> today becomes a graduate tomorrow.</p>

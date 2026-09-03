@@ -38,10 +38,10 @@ export default function HeaderNav() {
             </button>
             <div 
                 onClick={() => setOpen(!open)}
-                className={`ease-in-out overflow-hidden bg-black/50 absolute top-21.5 bottom-0 right-0 z-100
-                           duration-300 ${open ? 'w-full' : 'w-0'}`}
+                className={`ease-in-out overflow-hidden absolute top-21.5 bottom-0 right-0 z-100
+                           duration-300 ${open ? 'h-full w-full md:h-full md:w-full bg-black/50' : 'h-0 w-full md:h-full md:w-0 bg-transparent'}`}
             >
-                <div onClick={(e) => e.stopPropagation()} className="overflow-hidden ms-auto max-w-[100%] md:max-w-[50%] lg:max-w-[25%] w-full flex flex-col items-end gap-0 px-10 py-15 h-full bg-[#2a54fe]">
+                <div onClick={(e) => e.stopPropagation()} className="overflow-hidden ms-auto max-w-[100%] md:max-w-[50%] lg:max-w-[25%] max-h-[18.4%] md:max-h-full w-full flex flex-col items-center justify-center md:justify-start md:items-end gap-0 px-10 py-15 h-full bg-[#2a54fe]">
                     <NavLink 
                         href="/"
                         name="About"

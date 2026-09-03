@@ -6,7 +6,7 @@ import FooterComponent from "@/components/FooterComponent";
 export default function Home() {
   return (
     <div className="select-none bg-[#2a54fe] flex flex-col flex-1 items-center justify-center font-sans text-white">
-      <div className="relative w-full max-w-[120rem]">
+      <div className="relative w-full max-w-[120rem] overflow-hidden">
         <HeaderNav />
         <MainComponent />
         <FooterComponent />

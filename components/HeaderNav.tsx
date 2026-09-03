@@ -14,6 +14,7 @@ export default function HeaderNav() {
                 <h1 className="text-xl mt-0.5">Bridge Collective</h1>
             </div>
             <button
+                type="button"
                 className="cursor-pointer duration-300 group px-2 outline-0"
                 onClick={() => setOpen(!open)}
             >   
@@ -40,7 +41,7 @@ export default function HeaderNav() {
                 className={`ease-in-out overflow-hidden bg-black/50 absolute top-21.5 bottom-0 right-0 z-100
                            duration-300 ${open ? 'w-full' : 'w-0'}`}
             >
-                <div onClick={(e) => e.stopPropagation()} className="overflow-hidden ms-auto max-w-[100%] md:max-w-[50%] lg:max-w-[25%] w-full flex flex-col items-end gap-0 px-10 py-15 h-full bg-[#335cff]">
+                <div onClick={(e) => e.stopPropagation()} className="overflow-hidden ms-auto max-w-[100%] md:max-w-[50%] lg:max-w-[25%] w-full flex flex-col items-end gap-0 px-10 py-15 h-full bg-[#2a54fe]">
                     <NavLink 
                         href="/"
                         name="About"

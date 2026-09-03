@@ -6,11 +6,11 @@ import FooterComponent from "@/components/FooterComponent";
 export default function Home() {
   return (
     <div className="select-none bg-[#2a54fe] flex flex-col flex-1 items-center justify-center font-sans text-white">
-      <span className="relative w-full max-w-[120rem]">
+      <div className="relative w-full max-w-[120rem]">
         <HeaderNav />
         <MainComponent />
         <FooterComponent />
-      </span>
+      </div>
     </div>
   );
 }
